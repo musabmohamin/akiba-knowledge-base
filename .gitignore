@@ -13,3 +13,7 @@ __pycache__/
 
 # Log files
 *.log
+
+# Environment files
+.env
+.env.example
