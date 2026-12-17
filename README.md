@@ -1,7 +1,7 @@
 # Knowledge Base API
 
 A backend project developed as part of the Akiba Technologies
-Backend Development Bootcamp - Week 1.
+Backend Development Bootcamp .
 
 ## Project Description
 
