@@ -1,6 +1,8 @@
 # TechKnowledge Hub — Knowledge Base Database System
 
-A technology-focused knowledge management system built with **Python, PostgreSQL, SQL, and Psycopg** as part of the Akiba Technologies Software Engineering & Backend Bootcamp.
+
+A technology-focused knowledge management system developed as part of the **Akiba Technologies Software Engineering & Backend Bootcamp**, using **Python, PostgreSQL, SQL, and Psycopg**.
+
 
 TechKnowledge Hub is designed to organize technical learning resources, software engineering documentation, programming tutorials, database knowledge, embedded systems concepts, and firmware development materials.
 
